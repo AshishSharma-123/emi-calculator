@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EMI Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- PAGE HEADING -->
+        <h1>EMI Calculator</h1>
+
+        <p class="subtitle">
+            Calculate your monthly loan EMI easily.
+        </p>
+
+
+        <!-- MAIN CALCULATOR -->
+        <div class="calculator">
+
+
+            <!-- LEFT INPUT PANEL -->
+            <div class="form-panel">
+
+
+                <!-- LOAN AMOUNT -->
+                <div class="input-group">
+
+                    <div class="field-heading">
+
+                        <label for="amount">
+                            Loan amount (₹)
+                        </label>
+
+                        <span id="amountValue">₹0</span>
+
+                    </div>
+
+                    <input
+                        type="number"
+                        id="amount"
+                        min="1000"
+                        max="10000000"
+                        placeholder="Enter loan amount"
+                    >
+
+                    <input
+                        type="range"
+                        id="amountRange"
+                        min="1000"
+                        max="10000000"
+                        step="1000"
+                        value="1000"
+                    >
+
+                    <div class="range-labels">
+                        <span>₹1,000</span>
+                        <span>₹1 crore</span>
+                    </div>
+
+                </div>
+
+
+                <!-- INTEREST RATE -->
+                <div class="input-group">
+
+                    <div class="field-heading">
+
+                        <label for="rate">
+                            Annual interest rate (%)
+                        </label>
+
+                        <span id="rateValue">0%</span>
+
+                    </div>
+
+                    <input
+                        type="number"
+                        id="rate"
+                        min="0"
+                        max="40"
+                        step="0.1"
+                        placeholder="Enter interest rate"
+                    >
+
+                    <input
+                        type="range"
+                        id="rateRange"
+                        min="0"
+                        max="40"
+                        step="0.1"
+                        value="0"
+                    >
+
+                    <div class="range-labels">
+                        <span>0%</span>
+                        <span>40%</span>
+                    </div>
+
+                </div>
+
+
+                <!-- LOAN TENURE -->
+                <div class="input-group">
+
+                    <div class="field-heading">
+
+                        <label for="tenure">
+                            Loan tenure (years)
+                        </label>
+
+                        <span id="tenureValue">0 years</span>
+
+                    </div>
+
+                    <input
+                        type="number"
+                        id="tenure"
+                        min="1"
+                        max="30"
+                        placeholder="Enter loan tenure"
+                    >
+
+                    <input
+                        type="range"
+                        id="tenureRange"
+                        min="1"
+                        max="30"
+                        value="1"
+                    >
+
+                    <div class="range-labels">
+                        <span>1 year</span>
+                        <span>30 years</span>
+                    </div>
+
+                </div>
+
+
+                <!-- CLEAR BUTTON -->
+                <button id="clearBtn" type="button">
+                    Clear 
+                </button>
+
+
+            </div>
+
+
+            <!-- RIGHT RESULT PANEL -->
+            <div class="result-panel">
+
+
+                <p class="result-heading">
+                    Your estimated monthly EMI
+                </p>
+
+
+                <h1 id="emi">₹0</h1>
+
+
+                <div class="result-divider"></div>
+
+
+                <!-- PRINCIPAL -->
+                <div class="result-row">
+
+                    <span>Principal amount</span>
+
+                    <strong id="principal">₹0</strong>
+
+                </div>
+
+
+                <!-- TOTAL INTEREST -->
+                <div class="result-row">
+
+                    <span>Total interest</span>
+
+                    <strong id="interest">₹0</strong>
+
+                </div>
+
+
+                <!-- TOTAL REPAYMENT -->
+                <div class="result-row">
+
+                    <span>Total repayment</span>
+
+                    <strong id="total">₹0</strong>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,5 +1,6 @@
 # EMI Calculator
 #Live Demo: https://ashishsharma-123.github.io/emi-calculator/
+
 A simple, responsive EMI Calculator built using HTML, CSS, and JavaScript.
 
 ## Features
